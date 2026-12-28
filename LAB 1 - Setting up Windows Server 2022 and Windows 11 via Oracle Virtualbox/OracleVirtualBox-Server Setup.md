@@ -1,8 +1,10 @@
 # GOAL OF THIS LAB
 
-**🥅 Setup Windows Server 2022 and Windows 11 Pro inside Oracle VitrualBox**
-**🥅 Extending Windows Server License for 3 years for personal study purpose**
-**🥅 Configuration of Network inside VirtualBox**
+🥅 **Setup Windows Server 2022 and Windows 11 Pro inside Oracle VitrualBox**
+
+🥅 **Extending Windows Server License for 3 years for personal study purpose**
+
+🥅 **Configuration of Network inside VirtualBox**
 
 ## Oracle VirtualBox Server Setup
 
